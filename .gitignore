@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+output/
+out/
+out2/
+dist/
+build/
+node_modules/
+kit/
+kit.tar.gz
+*.tar.gz
+transcripts/
